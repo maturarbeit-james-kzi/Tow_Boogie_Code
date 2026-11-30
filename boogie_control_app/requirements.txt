@@ -1,0 +1,4 @@
+tkintermapview>=1.29
+pyserial>=3.5
+bleak>=0.22
+pillow>=10.0
